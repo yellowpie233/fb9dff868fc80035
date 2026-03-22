@@ -1,0 +1,8 @@
+Video URL:
+https://yellowpie233.github.io/player/?list=https://raw.githubusercontent.com/yellowpie233/fb9dff868fc80035/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://yellowpie233.github.io/player/?list=https://raw.githubusercontent.com/yellowpie233/fb9dff868fc80035/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (MoviesVerse.Me): https://user-images.lasyhost.tech/subtitles/221430be9dd81e2602bb03cc467d4fca.srt
